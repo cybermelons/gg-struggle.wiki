@@ -1,6 +1,11 @@
 Notes on GG:ST's API response payloads
 
-# Dumps
+# Database Dump
+
+The database contains metadata about the request-response transactions. Each row is a request-response transaction, where
+the key `dumpKey` is a hash of the url, method, raw request payload combined.
+
+Example of a partial dump from gg-struggle's db. Tables created in `gg-struggle/server.js`.
 
 ```
 42808a7bf3f7045c356c92821f6491f935b6c5e4|/api/statistics/get_newest_battle_follow|149 bytes|558 sec
@@ -13,4 +18,6 @@ b627588615559e35366585b10f1b5e2e203a4a7f|/api/sys/get_env|98 bytes|
 6a7c8e9005ad68c9d9656fe07e96fb2cc6faaac7|/api/sys/get_news|342909 bytes|1211 sec
 ```
 
-# Responses
+# Requests Responses
+
+Requests and responses are named `<key>.gameReq.dump` and `<key>.ggResp.dump` respectively. The files are byte-for-byte unencrypted dumps of the request data and responses.
