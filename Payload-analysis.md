@@ -1,0 +1,16 @@
+Notes on GG:ST's API response payloads
+
+# Dumps
+
+```
+42808a7bf3f7045c356c92821f6491f935b6c5e4|/api/statistics/get_newest_battle_follow|149 bytes|558 sec
+ead1f23afd1065231f1ddbca6edbf205813e7e97|/api/statistics/get_user_news|357 bytes|529 sec
+44df5184df6008b669e16c8850eb54ff5204d466|/api/statistics/set|59 bytes|545 sec
+bae236ac27292f3e97e1a17dbb1759e1e2af6808|/api/statistics/set|59 bytes|1016 sec
+534718da1689f6164259f69c5871900eb3258b38|/api/statistics/set|59 bytes|576 sec
+b627588615559e35366585b10f1b5e2e203a4a7f|/api/sys/get_env|98 bytes|
+61013395fdb6fe2f993fed40c9fc3653bb69947c|/api/sys/get_env|98 bytes|543 sec
+6a7c8e9005ad68c9d9656fe07e96fb2cc6faaac7|/api/sys/get_news|342909 bytes|1211 sec
+```
+
+# Responses
