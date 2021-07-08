@@ -21,3 +21,7 @@ b627588615559e35366585b10f1b5e2e203a4a7f|/api/sys/get_env|98 bytes|
 # Requests Responses
 
 Requests and responses are named `<key>.gameReq.dump` and `<key>.ggResp.dump` respectively. The files are byte-for-byte unencrypted dumps of the request data and responses.
+
+## Requests
+
+Requests are dumped as as a literal url-encoded POST payload. e.g. the file's contents say `data=9295b2..`. So we can hex-decode from byte 5.
