@@ -24,4 +24,17 @@ Requests and responses are named `<key>.gameReq.dump` and `<key>.ggResp.dump` re
 
 ## Requests
 
-Requests are dumped as as a literal url-encoded POST payload. e.g. the file's contents say `data=9295b2..`. So we can hex-decode from byte 5.
+Requests are dumped as as a literal url-encoded POST payload. e.g. the file's contents say `data=9295b2..`. So we can hex-decode from byte 5, past the `"data="` string.
+
+```
+$ tail -c +6 /tmp/gg-struggle/dumps/34c1dbe8d516d330d4c193eb259c9678d76dc953.gameReq.dump
+9295b2323130363132303034383433333930313438ad3630653738383164386562386502a5302e302e340396a001010dffff
+```
+
+Now we can pump this string into xxd to get its binary form and pipe it to a file. with `xxd` we can read the contents
+
+```
+$ tail -c +6 /tmp/gg-struggle/dumps/34c1dbe8d516d330d4c193eb259c9678d76dc953.gameReq.dump \ 
+     | xxd -r -p >out.bin
+$ xxd out.bin
+
