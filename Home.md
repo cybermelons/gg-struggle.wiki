@@ -1,1 +1,1 @@
-Welcome to the gg-struggle wiki!
+pls help
